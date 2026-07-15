@@ -1,0 +1,17 @@
+body {
+    box-shadow: 0;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+}
+
+.debug {
+    outline: 4px dashed slateblue;
+}
+.debug * {
+    outline: 4px dashed orange;
+}
+
+* {
+    box-sizing: border-box;
+}
